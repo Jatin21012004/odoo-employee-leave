@@ -1,0 +1,14 @@
+<odoo>
+    <!-- Employee Group -->
+    <record id="group_leave_employee" model="res.groups">
+        <field name="name">Leave Employee</field>
+        <field name="category_id" ref="base.module_category_hr"/>
+    </record>
+
+    <!-- Manager Group -->
+    <record id="group_leave_manager" model="res.groups">
+        <field name="name">Leave Manager</field>
+        <field name="implied_ids" eval="[(4, ref('employee_leave_mgmt.group_leave_employee'))]"/>
+        <field name="category_id" ref="base.module_category_hr"/>
+    </record>
+</odoo>

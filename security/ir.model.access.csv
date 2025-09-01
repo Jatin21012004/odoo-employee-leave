@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+leave_request_employee,leave_request_employee,model_leave_request,employee_leave_mgmt.group_leave_employee,1,0,1,0
+leave_request_manager,leave_request_manager,model_leave_request,employee_leave_mgmt.group_leave_manager,1,1,1,1
